@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login | MedAlert</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">💊 MedAlert</div>
+    <a href="index.html" class="nav-btn">Home</a>
+  </nav>
+
+  <!-- Login Section -->
+  <section class="auth-section">
+    <div class="auth-card">
+      <h2>Login</h2>
+      <p>Select role to continue</p>
+
+      <form onsubmit="login(event)">
+        <label>User Role</label>
+        <select id="role" required>
+          <option value="">-- Select Role --</option>
+          <option value="admin">Admin</option>
+          <option value="pharmacy">Pharmacy</option>
+          <option value="patient">Patient</option>
+        </select>
+
+        <label>Email</label>
+        <input type="email" required placeholder="example@gmail.com">
+
+        <label>Password</label>
+        <input type="password" required placeholder="********">
+
+        <button type="submit" class="btn primary full">Login</button>
+      </form>
+    </div>
+  </section>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

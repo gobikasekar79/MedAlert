@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Inventory | MedAlert</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">💊 MedAlert</div>
+    <a href="dashboard.html" class="nav-btn">Dashboard</a>
+    <a href="login.html" class="nav-btn" onclick="logout()">Logout</a>
+  </nav>
+
+  <!-- Inventory Section -->
+  <section class="inventory-section">
+    <h2>Inventory Management</h2>
+
+    <!-- Add Medicine -->
+    <div class="inventory-card">
+      <h3>Add Medicine</h3>
+
+      <div class="inventory-form">
+        <input type="text" id="medName" placeholder="Medicine Name">
+        <input type="number" id="medQty" placeholder="Quantity">
+        <input type="date" id="medExpiry">
+        <button class="btn primary" onclick="addMedicine()">Add</button>
+      </div>
+    </div>
+
+    <!-- Inventory Table -->
+    <div class="inventory-card">
+      <h3>Current Stock</h3>
+
+      <table class="inventory-table">
+        <thead>
+          <tr>
+            <th>Medicine</th>
+            <th>Quantity</th>
+            <th>Expiry Date</th>
+          </tr>
+        </thead>
+        <tbody id="inventoryTable">
+          <tr>
+            <td>Paracetamol</td>
+            <td>20</td>
+            <td>2026-01-10</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

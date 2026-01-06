@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Search Medicine | MedAlert</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">💊 MedAlert</div>
+    <a href="dashboard.html" class="nav-btn">Dashboard</a>
+    <a href="login.html" class="nav-btn" onclick="logout()">Logout</a>
+  </nav>
+
+  <!-- Search Section -->
+  <section class="search-section">
+    <h2>Search Medicine</h2>
+
+    <div class="search-controls">
+      <input type="text" id="searchInput" placeholder="Enter medicine name">
+      <select id="cityFilter">
+        <option value="">All Cities</option>
+        <option value="Chennai">Chennai</option>
+        <option value="Coimbatore">Coimbatore</option>
+      </select>
+      <button onclick="searchMedicine()" class="btn primary">Search</button>
+    </div>
+
+    <div id="results" class="search-results">
+      <!-- Results appear here -->
+    </div>
+  </section>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
